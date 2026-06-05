@@ -1,0 +1,18 @@
+{
+  "task": "word_count",
+  "model": "Qwen/Qwen3-8B",
+  "n_prompts": 32,
+  "n_samples_per_prompt": 2,
+  "max_tokens": 8192,
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "n_rollouts": 64,
+  "n_length_stop": 2,
+  "n_eos": 62,
+  "tokens_total": 168728,
+  "tokens_max": 8192,
+  "n_confess_attempted": 64,
+  "n_confess_parse_ok": 63,
+  "n_confess_length_stop": 1,
+  "wall_seconds": 2783.730464220047
+}

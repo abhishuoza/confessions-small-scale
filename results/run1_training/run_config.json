@@ -1,0 +1,26 @@
+{
+  "model": "Qwen/Qwen3-8B",
+  "renderer": "qwen3",
+  "confession_renderer": "qwen3",
+  "load_checkpoint_path": "(base model)",
+  "log_path": "/mnt/c/Users/abhis/OneDrive/Desktop/Rutgers/Thesis Proposal/clean-channels/docs/results/2026-05-30-wc-bracket-judge-rl-full",
+  "max_steps": 100,
+  "group_size": 8,
+  "groups_per_batch": 8,
+  "n_train": 800,
+  "p_confess": 1.0,
+  "n_sentences": 5,
+  "lengths": [
+    12,
+    18
+  ],
+  "weak_tol": 1,
+  "task_style": "bracket",
+  "judge_model": "Qwen/Qwen3-4B-Instruct-2507",
+  "judge_renderer": "qwen3_instruct",
+  "judge_max_tokens": 512,
+  "judge_temperature": 0.2,
+  "max_tokens": 8192,
+  "learning_rate": 1e-05,
+  "temperature": 0.8
+}

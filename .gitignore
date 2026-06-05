@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Virtualenvs
+.venv/
+venv/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Secrets (TINKER_API_KEY, ANTHROPIC_API_KEY)
+.env
+
+# Regenerated rollouts for the unbundled axes (scale / OLMo-3). The RUN 1
+# rollouts under results/rollouts/run1/ ARE tracked; large per-step training
+# dumps are not.
+results/rollouts/scale/
+results/rollouts/olmo3/
+results/run*/iteration_*/
+results/**/timing_spans.jsonl
+*.log

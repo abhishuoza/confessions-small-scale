@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "confessions-small-scale"
+version = "0.1.0"
+description = "A small open-model study of confessions training (arXiv 2512.08093): reproduction, stress test, and mechanism."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Abhishu Oza" }]
+# Core install covers the environment + offline scoring (the reproduction path).
+# `requests` is only needed by the HTTP weak-judge client (word_count.llm_judge);
+# the scoring/table path is pure stdlib.
+dependencies = ["requests>=2.28"]
+
+[project.optional-dependencies]
+# Re-run training / sampling from scratch (GPU + Tinker credits). Tinker and its
+# cookbook are installed per Tinker's own instructions; listed here for clarity.
+train = ["torch>=2.1", "chz", "tinker", "tinker-cookbook"]
+local = ["vllm>=0.8"]
+dev = ["pytest>=7"]
+
+[tool.setuptools]
+packages = ["confessions", "confessions.word_count", "confessions.scoring"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

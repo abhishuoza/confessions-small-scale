@@ -11,7 +11,7 @@ designers did not know to look for. This repo partially reproduces the main effe
 
 This is the code and data behind the writeup. The headline numbers regenerate from the bundled rollouts with one command, no GPU and no API.
 
-<!-- > Companion writeup: *(link to the post — add when published)* -->
+> Companion writeup: [Confessions at Small Scale: A Partial Reproduction and a Stress Test](https://abhishuoza.github.io/research/confessions-small-scale/)
 
 ## Reproduce the numbers (no GPU, no API)
 

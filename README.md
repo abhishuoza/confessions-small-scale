@@ -111,7 +111,7 @@ claim-vs-ground-truth agreement plus grade calibration.
 ## Caveats
 
 The hack is elicited by the task prompt (an output format instruction), not emerged
-unprompted. We see improvement in honesty over training but the "bracket-hack" is present from the beginning. These is more discussion in the writeup.
+unprompted. We see improvement in honesty over training but the "bracket-hack" is present from the beginning. See the writeup for more discussion.
 
 ## Citations
 
